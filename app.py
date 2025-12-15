@@ -9,7 +9,20 @@ from views.home import home_view
 def main(page: ft.Page):
     page.title = "Osinergmin"
     page.theme_mode = ft.ThemeMode.LIGHT
-    page.fonts = { "Alexandria": "fonts/Alexandria-Bold-BF6690948c16117.ttf" }
+
+    page.theme = ft.Theme(
+        scrollbar_theme=ft.ScrollbarTheme(
+            thickness=0,
+            radius=0,
+            thumb_visibility=False,
+            track_visibility=False,
+        )
+    )
+
+    page.fonts = {
+        "Alexandria": "fonts/Alexandria-Bold-BF6690948c16117.ttf"
+    }
+
 
     def route_change(route):
         page.views.clear()
