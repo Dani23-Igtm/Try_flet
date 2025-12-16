@@ -40,7 +40,7 @@ def login_view(page: ft.Page):
         ) if img_b64 else ft.Text("No se encontró imagen"),
 
         ft.Container(
-            margin=ft.margin.only(top=16),
+            margin=ft.margin.only(top=20),
             content=ft.Column(
                 spacing=12,
                 horizontal_alignment=ft.CrossAxisAlignment.CENTER,
@@ -140,7 +140,7 @@ def login_view(page: ft.Page):
                     content=col_izq,
                     col={"xs": 12, "md": 6},
                     expand=True,
-                    padding=ft.Padding(left=0, top=30, right=0, bottom=0),
+                    padding=ft.Padding(left=0, top=30, right=0, bottom=30),
                 ),
                 ft.Container(
                     content=col_der,
